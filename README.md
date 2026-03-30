@@ -1,37 +1,121 @@
-# OSS Audit Project
+# OSS Audit — Git
+### Open Source Software Capstone Project | VITyarthi
+
+---
 
 ## Student Details
-Name: Prerana Chauhan  
-Roll Number: (24BCE10750)  
+
+| Field | Details |
+|-------|---------|
+| Name | Prerana Chauhan |
+| Registration Number | 24BCE10750 |
+| Software Audited | Git |
+| License | GPL v2 |
 
 ---
 
-## Chosen Software
-Git – A distributed version control system used for tracking changes in source code and enabling collaborative development.
+## About This Project
+
+This project is a structured audit of Git, a free and open-source
+distributed version control system created by Linus Torvalds in 2005.
+The audit covers Git's origin, license, ethics, Linux footprint,
+ecosystem, and a comparison with proprietary alternatives.
 
 ---
 
-## Description of Scripts
+## Scripts
 
-### Script 1: System Identity Report
-This script displays system information such as kernel version, current user, system uptime, current date, and Linux distribution details.
+### Script 1 — System Identity Report
+Displays a welcome screen showing the Linux distribution, kernel
+version, logged-in user, home directory, uptime, and OS license.
 
-### Script 2: FOSS Package Inspector
-This script checks whether Git is installed on the system and displays its version and maintainer details.
-
-### Script 3: Disk & Permission Auditor
-This script analyzes important system directories and displays their permissions and disk usage.
-
-### Script 4: Log Analyzer
-This script searches for a keyword (default: "error") in a specified log file, counts the number of occurrences, and displays the last 5 matching lines.
-
-### Script 5: Open Source Manifesto Generator
-This script takes user input and generates a personalized open-source manifesto saved in a text file.
+**Run:**
+```bash
+chmod +x script1.sh
+./script1.sh
+```
 
 ---
 
-## Step-by-Step Instructions to Run
+### Script 2 — FOSS Package Inspector
+Checks whether Git is installed, displays its version and license
+info, and prints a philosophy note using a case statement.
 
-1. Open Ubuntu terminal (WSL)
+**Run:**
+```bash
+chmod +x script2.sh
+./script2.sh
+```
 
-2. Navigate to the project directory:
+---
+
+### Script 3 — Disk and Permission Auditor
+Loops through key system directories and reports their permissions,
+owner, and disk usage. Also checks Git's config file.
+
+**Run:**
+```bash
+chmod +x script3.sh
+./script3.sh
+```
+
+---
+
+### Script 4 — Log File Analyzer
+Reads a log file line by line and counts occurrences of a keyword.
+Prints a summary and the last 5 matching lines.
+
+**Run:**
+```bash
+chmod +x script4.sh
+./script4.sh /var/log/syslog error
+```
+
+**Arguments:**
+- Argument 1: Path to any log file
+- Argument 2: Keyword to search for (default is 'error')
+
+---
+
+### Script 5 — Open Source Manifesto Generator
+Asks the user 3 interactive questions and generates a personalised
+open source philosophy statement, saved to a .txt file.
+
+**Run:**
+```bash
+chmod +x script5.sh
+./script5.sh
+```
+
+---
+
+## How to Run All Scripts
+```bash
+# Clone the repository
+git clone https://github.com/Crishav99/Crishav99-oss-audit--24BCE10969-
+
+# Navigate into the folder
+cd oss-audit-24BCE10969
+
+# Give execute permission to all scripts
+chmod +x *.sh
+
+# Run each script
+./script1.sh
+./script2.sh
+./script3.sh
+./script4.sh /var/log/syslog error
+./script5.sh
+```
+
+---
+
+## Dependencies
+
+- Linux or WSL (Ubuntu 22.04 or 24.04 recommended)
+- Bash 5.0 or above
+- Git 2.0 or above
+- dpkg (for Script 2 — available by default on Ubuntu)
+
+---
+
