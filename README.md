@@ -92,10 +92,10 @@ chmod +x script5.sh
 ## How to Run All Scripts
 ```bash
 # Clone the repository
-git clone https://github.com/Crishav99/Crishav99-oss-audit--24BCE10969-
+https://github.com/chauhan-prerana/oss-audit-24BCE10750.git
 
 # Navigate into the folder
-cd oss-audit-24BCE10969
+cd oss-audit-24BCE10750
 
 # Give execute permission to all scripts
 chmod +x *.sh
